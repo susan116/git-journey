@@ -1,8 +1,5 @@
 one
 1
-<<<<<<< Updated upstream
 555
-=======
->>>>>>> Stashed changes
 
-hello three
+Hello 3 floor
